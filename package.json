@@ -1,0 +1,19 @@
+{
+  "name": "remote-file-app",
+  "version": "1.0.0",
+  "description": "CLI tool to serve a directory with web UI for browsing, editing, uploading, and managing files",
+  "type": "module",
+  "bin": {
+    "remote-file-app": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "public/"
+  ],
+  "keywords": ["file-explorer", "editor", "cli", "serve", "codemirror"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

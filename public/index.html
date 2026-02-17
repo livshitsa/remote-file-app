@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>remote-file-app</title>
+  <link rel="stylesheet" href="/~/css/style.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "codemirror": "https://esm.sh/*codemirror@6.0.1",
+      "@codemirror/autocomplete": "https://esm.sh/*@codemirror/autocomplete@6.18.6",
+      "@codemirror/commands": "https://esm.sh/*@codemirror/commands@6.8.1",
+      "@codemirror/language": "https://esm.sh/*@codemirror/language@6.11.0",
+      "@codemirror/lint": "https://esm.sh/*@codemirror/lint@6.8.5",
+      "@codemirror/search": "https://esm.sh/*@codemirror/search@6.5.10",
+      "@codemirror/state": "https://esm.sh/*@codemirror/state@6.5.2",
+      "@codemirror/view": "https://esm.sh/*@codemirror/view@6.36.5",
+      "@codemirror/lang-javascript": "https://esm.sh/*@codemirror/lang-javascript@6.2.3",
+      "@codemirror/lang-html": "https://esm.sh/*@codemirror/lang-html@6.4.9",
+      "@codemirror/lang-css": "https://esm.sh/*@codemirror/lang-css@6.3.1",
+      "@codemirror/lang-json": "https://esm.sh/*@codemirror/lang-json@6.0.1",
+      "@codemirror/lang-markdown": "https://esm.sh/*@codemirror/lang-markdown@6.3.1",
+      "@codemirror/lang-python": "https://esm.sh/*@codemirror/lang-python@6.1.7",
+      "@codemirror/lang-yaml": "https://esm.sh/*@codemirror/lang-yaml@6.1.2",
+      "@lezer/common": "https://esm.sh/*@lezer/common@1.2.3",
+      "@lezer/highlight": "https://esm.sh/*@lezer/highlight@1.2.1",
+      "@lezer/lr": "https://esm.sh/*@lezer/lr@1.4.2",
+      "@lezer/javascript": "https://esm.sh/*@lezer/javascript@1.5.1",
+      "@lezer/css": "https://esm.sh/*@lezer/css@1.1.11",
+      "@lezer/html": "https://esm.sh/*@lezer/html@1.3.10",
+      "@lezer/json": "https://esm.sh/*@lezer/json@1.0.3",
+      "@lezer/markdown": "https://esm.sh/*@lezer/markdown@1.4.2",
+      "@lezer/python": "https://esm.sh/*@lezer/python@1.1.15",
+      "@lezer/yaml": "https://esm.sh/*@lezer/yaml@1.0.3",
+      "@marijn/find-cluster-break": "https://esm.sh/*@marijn/find-cluster-break@1.0.2",
+      "crelt": "https://esm.sh/*crelt@1.0.6",
+      "style-mod": "https://esm.sh/*style-mod@4.1.2",
+      "w3c-keyname": "https://esm.sh/*w3c-keyname@2.2.8",
+      "marked": "https://esm.sh/marked@15.0.7"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div class="toolbar" id="toolbar">
+    <nav class="breadcrumb" id="breadcrumb"></nav>
+    <div class="toolbar-actions">
+      <button id="btn-new-file" class="btn dir-action">New File</button>
+      <button id="btn-new-folder" class="btn dir-action">New Folder</button>
+      <button id="btn-upload" class="btn dir-action">Upload</button>
+    </div>
+  </div>
+  <div id="app"></div>
+  <div id="drop-overlay" class="drop-overlay hidden">Drop files to upload</div>
+  <script type="module" src="/~/js/app.js"></script>
+</body>
+</html>
